@@ -1,5 +1,5 @@
 ARG CADDY_VERSION=2.11.9
-ARG ALPINE_VERSION=3.24.4
+ARG ALPINE_VERSION=3.25.1
 
 # ---- Builder Stage ----
 FROM caddy:${CADDY_VERSION}-builder AS builder
